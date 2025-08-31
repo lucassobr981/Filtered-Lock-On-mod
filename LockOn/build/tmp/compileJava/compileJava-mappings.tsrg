@@ -1,0 +1,2 @@
+com/shin/lockon/mixin/MouseHandlerMixin minecraft f_91503_
+com/shin/lockon/mixin/EntityRenderDispatcherMixin cameraOrientation ()Lcom/mojang/math/Quaternion; m_114470_

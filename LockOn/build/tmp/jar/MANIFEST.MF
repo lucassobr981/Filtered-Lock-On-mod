@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: lockon
+Specification-Vendor: Shin
+Specification-Version: 1
+Implementation-Title: lockon
+Implementation-Version: 1.0
+Implementation-Vendor: Shin
+Implementation-Timestamp: 2025-08-26T00:26:24-0300
+MixinConfigs: lockon.mixins.json
+
